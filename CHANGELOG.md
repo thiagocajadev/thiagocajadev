@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 
 ### Added
 
+- Reordered the `Projetos em Destaque` / `Featured Projects` block in both READMEs around the developer's two priorities: Spec-Driven Guide first and Flex Patchbay second. Simulador Reforma Tributária Core, Code Style, DoDocs, PayCheck BR, Clone TabNews and MVP Finance Dashboard follow. Spec-Driven Guide Prompts, League Teamfight Mode and Balta Projects Archive left the block; the guide already links to its prompts. MVP Finance Dashboard holds eighth place to keep a .NET project in view, since the rest of the block is JavaScript and TypeScript. GitHub's native pins stay apart from this block so the profile does not show the same project twice.
 - Added the `Banda Rastros Apagados` link (`bandarastrosapagados.com.br`) below the Backend Showcase in the "Conheça meu trabalho" / "Get to know my work" section of both READMEs, describing the original music project made with AI.
 - Changed the pacman workflow schedule from daily to weekly (Sunday 03:00 UTC) and removed its `push` trigger. A README commit no longer regenerates the SVG or starts the Pages build that follows it.
 - Set the `Projetos em Destaque` / `Featured Projects` block to eight pinned cards in both READMEs, in the order the developer chose: Code Style, DoDocs, Spec-Driven Guide, Spec-Driven Guide Prompts, PayCheck BR, League Teamfight Mode, Clone TabNews and Balta Projects Archive. Clone TabNews and Balta sit at positions seven and eight so they land on the same row of the two-column grid.
