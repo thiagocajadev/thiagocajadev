@@ -1,4 +1,4 @@
-![Thiago Caja Dev Header](docs/assets/img/thiagocajadev-github-header-banner-v1.png)
+![Thiago Cajá, Spec-Driven Guide: você conduz, a agente escreve. A Cadija, agente secreta, pilota um kart, passa por BRIEF e MAKE e chega ao END](docs/assets/img/thiagocajadev-github-header-banner-v9-pt.png)
 
 # Seja bem-vindo(a) <img src="https://user-images.githubusercontent.com/74038190/213844263-a8897a51-32f4-4b3b-b5c2-e1528b89f6f3.png" width="50px" alt="Hand Wave" />
 
