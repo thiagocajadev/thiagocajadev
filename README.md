@@ -6,13 +6,15 @@
 
 Olá **Dev**, **Tech Recruiter** e **entusiasta do código**!
 
-Sou o **Thiago Cajá**. Comecei na Tecnologia em **2007**, passando pelo suporte técnico e administração de servidores. Foi criando meus primeiros scripts `.bat` para automatizar tarefas repetitivas que entendi o valor de ganhar tempo e eficiência. Desde então, busco sempre por melhoria contínua.
+Sou o **Thiago Cajá**. Comecei na Tecnologia em **2007**, no suporte técnico e na administração de servidores. Foi criando scripts `.bat` para automatizar tarefas repetitivas que entendi o valor de ganhar tempo. Desde então, busco a melhoria contínua.
 
-Explorei diferentes linguagens, como Java, VB e PHP, até me firmar no ecossistema **.NET (C#)**. Liderar um time de suporte (**Helpdesk**) me ensinou algo que levo até hoje: raramente o computador ou o sistema é todo o problema. O código é uma ferramenta para resolver dores de pessoas reais e manter os processos funcionando.
+Programei em Java, VB e PHP até me firmar no ecossistema **.NET (C#)**. Liderar um time de **Helpdesk** me ensinou uma lição que levo até hoje: raramente a culpa é só do computador ou do sistema. Software é uma ferramenta para aliviar dores de pessoas reais.
 
-Hoje, utilizo uma **stack moderna** (**.NET**, **React**, **Docker**, **Postgres**) unindo a solidez da engenharia de software com a agilidade do mundo **AI-Native**. Minha meta é construir sistemas robustos e seguros, sempre buscando simplificar e facilitar a rotina de desenvolvedores e usuários.
+Hoje trabalho com **.NET**, **React**, **Docker** e **Postgres**, lado a lado com agentes de IA (**Claude Code**, **Codex**, **Hermes**). Eu aprovo a especificação e o agente escreve o código. A segurança vem sempre em primeiro lugar.
 
-Eu nunca vou saber todas as respostas, mas sei pesquisar e buscar alternativas. Meu propósito é **Resolver Problemas**.
+Não me limito a uma linguagem ou tecnologia. Com bons fundamentos, escolho a opção mais confiável para cada caso, e sigo estudando novidades, como **Rust**.
+
+Nunca vou saber todas as respostas, mas sei pesquisar e encontrar alternativas. Meu propósito é **Resolver Problemas**.
 
 > [!IMPORTANT]
 > **"Evite o complexo, prefira o simples e sofisticado"**
@@ -26,6 +28,8 @@ Eu nunca vou saber todas as respostas, mas sei pesquisar e buscar alternativas. 
 
 Confira como desenvolvo aplicações completas, aplicando **checklists de segurança e compliance**:
 
+- [Spec-Driven Guide](https://specdrivenguide.org) → Meu projeto principal, open source no npm. É o método que uso com agentes de IA: especificação aprovada antes do código.
+
 - [Frontend Showcase](https://fs.thiagocaja.dev) → Telas modernas, limpas e responsivas, buscando a melhor experiência para o usuário.
 
 - [Backend Showcase](https://bs.thiagocaja.dev) → Melhores práticas em APIs, servindo dados de forma segura para o frontend e mobile.
@@ -35,8 +39,6 @@ Confira como desenvolvo aplicações completas, aplicando **checklists de segura
 - [Cola na eleição](https://colanaeleicao.com.br) → Simula votação e gera colinha eleitoral com dados reais do TSE.
 
 - [Meu time joga](https://meutimejoga.org) → Chat IA especialista em futebol, além de dados e estatísticas de clubes e seleções.
-
-- [Spec-Driven Guide](https://specdrivenguide.org) → Guia de Desenvolvimento Orientado por Especificações para trabalhar com IA.
 
 - [Code Style](https://thiagocajadev.github.io/code-style) → Meu estilo de escrever e manter códigos.
 
@@ -63,9 +65,6 @@ Meu propósito de vida é ajudar. Percorro esse caminho via TI, consertando e co
 > **"Em tempos de IA, pratique a IE (Inteligência Emocional)."**
 >
 > A Inteligência Artificial é uma ferramenta incrível e te amplifica, mas as decisões devem ser tomadas com base em dados e não achismos.
-
-Está começando a utilizar a metodologia SDD (Spec-Driven Development) nos projetos? Esse guia pode te ajudar [specdrivenguide.org](https://specdrivenguide.org). Venha fazer parte!
-<br>
 
 Ultimamente faço um `dump` de pensamentos, escrevendo no meu [blog](https://thiagocaja.dev).
 
@@ -456,7 +455,7 @@ Seguir sopa de letrinhas como DDD, TDD, SOLID e YAGNI ajuda, mas não é o ponto
 
 > 👨🏻‍💻 O passo a passo completo, com os conceitos e a versão em inglês, está em [Anti-Patterns: evite problemas conhecidos](https://thiagocaja.dev/blog/anti-patterns-evite-problemas-conhecidos/).
 
-Bom é isso! Agora com uma visão maior e com o foco em gestão de projetos e pessoas, vamos falar de governança no próximo tópico.
+Bom, é isso! Agora com uma visão maior e com o foco em gestão de projetos e pessoas, vamos falar de governança no próximo tópico.
 
 ---
 
@@ -467,7 +466,7 @@ Bom é isso! Agora com uma visão maior e com o foco em gestão de projetos e pe
 
 ### Governança Técnica
 
-Governar significa ter o controle sobre o projeto e garantir seu ciclo de vida. Ferramentas como indicadores e monitoramento, embasam a tomada de decisões, direcionando as ações ideais no momento adequado.
+Governar significa ter o controle sobre o projeto e garantir seu ciclo de vida. Ferramentas como indicadores e monitoramento embasam a tomada de decisões, direcionando as ações ideais no momento adequado.
 
 Se eu tenho a visão de que algo começou a degradar e precisa de mais recursos, consigo ajustar antes que haja impacto.
 
@@ -498,11 +497,11 @@ Para um desenvolvimento saudável, precisamos distinguir dois momentos:
 
 Abaixo listo 8 passos que considero fundamentais para um desenvolvimento saudável:
 
-`FUNDAÇÃO` → `SEGURANÇA` → `INTEGRAÇÃO CONTÍNUA` → `CONTROLE DE ACESSO` → `TELA DO APLICATIVO` → `DOMÍNIO` → `PRODUÇÃO` → `OPERACÕES`
+`FUNDAÇÃO` → `SEGURANÇA` → `INTEGRAÇÃO CONTÍNUA` → `CONTROLE DE ACESSO` → `TELA DO APLICATIVO` → `DOMÍNIO` → `PRODUÇÃO` → `OPERAÇÕES`
 
 **Explicando em detalhes cada passo**: [Esteira de Ciclo de Vida](docs/md/pt-br/SDLC-DETALHES.md)
 
-Para cada etapa desse ciclo, o ideal definir uma metodologia como guia. Abaixo falo sobre a escolha do **Desenvolvimento Guiado por Especificação (SDD)**.
+Para cada etapa desse ciclo, o ideal é definir uma metodologia como guia. Abaixo falo sobre a escolha do **Desenvolvimento Guiado por Especificação (SDD)**.
 
 ### Desenvolvimento Guiado por Especificação - SDD
 
@@ -632,11 +631,12 @@ O Spec-Driven é um tipo de **Harness** (Aproveitamento de conhecimento), que ut
 
 ### IA generativa
 
-[![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white)](https://anthropic.com/claude)
+[![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://anthropic.com/claude)
+[![Codex](https://img.shields.io/badge/Codex-10a37f?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI+PHBhdGggZD0ibTEyIDIgMi40IDYuNkwyMSAxMWwtNi42IDIuNEwxMiAyMGwtMi40LTYuNkwzIDExbDYuNi0yLjR6Ii8+PC9zdmc+)](https://github.com/openai/codex)
 [![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)](https://gemini.google.com/)
-[![Kimi](https://img.shields.io/badge/Kimi-000000?style=for-the-badge&logo=moonrepo&logoColor=white)](https://www.kimi.com/)
+[![Kimi](https://img.shields.io/badge/Kimi-000000?style=for-the-badge&logo=kimi&logoColor=white)](https://www.kimi.com/)
 [![ChatGPT Plus](https://img.shields.io/badge/ChatGPT_Plus-10a37f?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI+PHBhdGggZD0ibTEyIDIgMi40IDYuNkwyMSAxMWwtNi42IDIuNEwxMiAyMGwtMi40LTYuNkwzIDExbDYuNi0yLjR6Ii8+PC9zdmc+)](https://openai.com/chatgpt)
-[![DeepSeek](https://img.shields.io/badge/DeepSeek-4D6BFE?style=for-the-badge&logo=deepnote&logoColor=white)](https://www.deepseek.com/)
+[![DeepSeek](https://img.shields.io/badge/DeepSeek-4D6BFE?style=for-the-badge&logo=deepseek&logoColor=white)](https://www.deepseek.com/)
 
 ### IDEs & editores
 
@@ -684,9 +684,9 @@ O Spec-Driven é um tipo de **Harness** (Aproveitamento de conhecimento), que ut
 
 ### Aprendizado Contínuo
 
-- [curso.dev](https://curso.dev) → JavaScript, Next.js, Postgres, React
+- [curso.dev](https://curso.dev) → Melhor curso de IA e WEB, sem enrolação e com didática incrível
 - [balta.io](https://balta.io) → Universo .NET
-- [Anthropic](https://www.anthropic.com/learn) → Cursos de IA
+- [Anthropic](https://academy.claude.com/) → Cursos de IA
 
 ### Dicas para seu Perfil GitHub
 
@@ -742,10 +742,10 @@ O Spec-Driven é um tipo de **Harness** (Aproveitamento de conhecimento), que ut
 <br>
 
 <span>
-  <img height="200" src="https://github-readme-stats-v1-thiagocajadev.vercel.app/api?username=thiagocajadev&include_all_commits=true&show=prs_merged_percentage&hide=contribs&show_icons=true&hide_border=true&theme=github_dark_dimmed&rank_icon=github&cache_seconds=604800" />
+  <img height="200" src="https://github-readme-stats-v1-thiagocajadev.vercel.app/api?username=thiagocajadev&include_all_commits=true&show=prs_merged_percentage&hide=contribs&show_icons=true&hide_border=true&theme=github_dark_dimmed&rank_icon=github&cache_seconds=604800" alt="Estatísticas do GitHub de Thiago Cajá" />
 </span>
 <span>
-  <img height="200" src="https://github-readme-stats-v1-thiagocajadev.vercel.app/api/top-langs?username=thiagocajadev&layout=compact&langs_count=8&card_width=370&hide_border=true&theme=github_dark_dimmed&cache_seconds=604800" />
+  <img height="200" src="https://github-readme-stats-v1-thiagocajadev.vercel.app/api/top-langs?username=thiagocajadev&layout=compact&langs_count=8&card_width=370&hide_border=true&theme=github_dark_dimmed&cache_seconds=604800" alt="Linguagens mais usadas por Thiago Cajá no GitHub" />
 </span>
 <br><br>
 

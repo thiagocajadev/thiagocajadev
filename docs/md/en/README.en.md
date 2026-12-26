@@ -6,13 +6,15 @@
 
 Hello **Dev**, **Tech Recruiter**, and **code enthusiast**!
 
-I'm **Thiago Cajá**. I started in Technology in **2007**, initially working in technical support and server administration. It was by creating my first `.bat` scripts to automate repetitive tasks that I realized the value of efficiency and saving time. Since then, I have always strived for continuous improvement.
+I'm **Thiago Cajá**. I started in Technology in **2007**, in technical support and server administration. Writing `.bat` scripts to automate repetitive tasks is how I learned the value of saving time. Since then, I have pursued continuous improvement.
 
-I explored several languages, among them Java, VB and PHP, before settling into the **.NET (C#)** ecosystem. Leading a support team (**Helpdesk**) taught me a lesson I still carry: the computer or the system is rarely the whole problem. Code is one tool for solving what real people struggle with, and for keeping processes running.
+I programmed in Java, VB and PHP before settling into the **.NET (C#)** ecosystem. Leading a **Helpdesk** team taught me a lesson I still carry: the computer or the system is rarely the only one to blame. Software is a tool to ease the pain of real people.
 
-Today, I work with a **modern stack** (**.NET**, **React**, **Docker**, **Postgres**), blending software engineering solidity with the agility of the **AI-Native** world. My goal is to build robust and secure systems, always aiming to simplify and facilitate the daily routines of developers and users.
+Today I work with **.NET**, **React**, **Docker** and **Postgres**, side by side with AI agents (**Claude Code**, **Codex**, **Hermes**). I approve the specification and the agent writes the code. Security always comes first.
 
-I will never know all the answers, but I know how to research and search for alternatives. My purpose is to **Solve Problems**.
+I don't limit myself to one language or technology. With solid fundamentals, I choose the most reliable option for each case, and I keep studying what's new, like **Rust**.
+
+I will never know all the answers, but I know how to research and find alternatives. My purpose is to **Solve Problems**.
 
 > [!IMPORTANT]
 > **"Avoid the complex, prefer the simple and sophisticated"**
@@ -26,6 +28,8 @@ I will never know all the answers, but I know how to research and search for alt
 
 See how I build complete applications, applying **security and compliance checklists**:
 
+- [Spec-Driven Guide](https://specdrivenguide.org) → My main project, open source on npm. It is the method I use with AI agents: the specification is approved before the code.
+
 - [Frontend Showcase](https://fs.thiagocaja.dev) → Modern, clean, and responsive screens, aiming for the best possible user experience.
 
 - [Backend Showcase](https://bs.thiagocaja.dev) → Best practices in APIs, serving data securely to both frontend and mobile.
@@ -35,8 +39,6 @@ See how I build complete applications, applying **security and compliance checkl
 - [Cola na eleição](https://colanaeleicao.com.br) → Simulates the vote and builds a voter's cheat sheet from real data published by the TSE, Brazil's electoral court.
 
 - [Meu time joga](https://meutimejoga.org) → AI Chat specialized in football, as well as data and statistics of clubs and national teams.
-
-- [Spec-Driven Guide](https://specdrivenguide.org) → Guide to Development guided by specifications to work with AI.
 
 - [Code Style](https://thiagocajadev.github.io/code-style) → My style of writing and maintaining code.
 
@@ -63,9 +65,6 @@ My life purpose is to help. I follow this path through IT, fixing and building t
 > **"In times of AI, practice EI (Emotional Intelligence)."**
 >
 > Artificial Intelligence is an incredible tool and amplifies you, but decisions should be made based on data, not guesswork.
-
-Are you starting to use the SDD (Spec-Driven Development) methodology in your projects? This guide can help you [specdrivenguide.org](https://specdrivenguide.org). Come join us!
-<br>
 
 Lately, I've been doing a "thought dump" on my [blog](https://thiagocaja.dev).
 
@@ -504,7 +503,7 @@ For each stage of this cycle, it is ideal to define a methodology as a guide. Be
 
 ### Spec-Driven Development - SDD
 
-> **"The specification drives the code, not the contrary."**
+> **"The specification drives the code, not the other way around."**
 
 Now with a view of processes, there's nothing better than defining the work methodology. I see that the market is moving towards an **AI-Native** workflow. **SDD** - Spec-Driven Development, is a promising path for the Developer to act in partnership with AI Agents. Below are the main phases of this approach:
 
@@ -630,11 +629,12 @@ Spec-Driven is a type of **Harnessing**, which uses specification concepts for A
 
 ### Generative AI
 
-[![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white)](https://anthropic.com/claude)
+[![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://anthropic.com/claude)
+[![Codex](https://img.shields.io/badge/Codex-10a37f?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI+PHBhdGggZD0ibTEyIDIgMi40IDYuNkwyMSAxMWwtNi42IDIuNEwxMiAyMGwtMi40LTYuNkwzIDExbDYuNi0yLjR6Ii8+PC9zdmc+)](https://github.com/openai/codex)
 [![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)](https://gemini.google.com/)
-[![Kimi](https://img.shields.io/badge/Kimi-000000?style=for-the-badge&logo=moonrepo&logoColor=white)](https://www.kimi.com/)
+[![Kimi](https://img.shields.io/badge/Kimi-000000?style=for-the-badge&logo=kimi&logoColor=white)](https://www.kimi.com/)
 [![ChatGPT Plus](https://img.shields.io/badge/ChatGPT_Plus-10a37f?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI+PHBhdGggZD0ibTEyIDIgMi40IDYuNkwyMSAxMWwtNi42IDIuNEwxMiAyMGwtMi40LTYuNkwzIDExbDYuNi0yLjR6Ii8+PC9zdmc+)](https://openai.com/chatgpt)
-[![DeepSeek](https://img.shields.io/badge/DeepSeek-4D6BFE?style=for-the-badge&logo=deepnote&logoColor=white)](https://www.deepseek.com/)
+[![DeepSeek](https://img.shields.io/badge/DeepSeek-4D6BFE?style=for-the-badge&logo=deepseek&logoColor=white)](https://www.deepseek.com/)
 
 ### IDEs & editors
 
@@ -682,9 +682,9 @@ Spec-Driven is a type of **Harnessing**, which uses specification concepts for A
 
 ### Continuous Learning
 
-- [curso.dev](https://curso.dev) → JavaScript, Next.js, Postgres, React
+- [curso.dev](https://curso.dev) → The best AI and web course, straight to the point and brilliantly taught
 - [balta.io](https://balta.io) → .NET Universe
-- [Anthropic](https://www.anthropic.com/learn) → AI Courses
+- [Anthropic](https://academy.claude.com/) → AI Courses
 
 ### Tips for your GitHub Profile
 
@@ -740,10 +740,10 @@ Spec-Driven is a type of **Harnessing**, which uses specification concepts for A
 <br>
 
 <span>
-  <img height="200" src="https://github-readme-stats-v1-thiagocajadev.vercel.app/api?username=thiagocajadev&include_all_commits=true&show=prs_merged_percentage&hide=contribs&show_icons=true&hide_border=true&theme=github_dark_dimmed&rank_icon=github&cache_seconds=604800" />
+  <img height="200" src="https://github-readme-stats-v1-thiagocajadev.vercel.app/api?username=thiagocajadev&include_all_commits=true&show=prs_merged_percentage&hide=contribs&show_icons=true&hide_border=true&theme=github_dark_dimmed&rank_icon=github&cache_seconds=604800" alt="Thiago Cajá's GitHub stats" />
 </span>
 <span>
-  <img height="200" src="https://github-readme-stats-v1-thiagocajadev.vercel.app/api/top-langs?username=thiagocajadev&layout=compact&langs_count=8&card_width=370&hide_border=true&theme=github_dark_dimmed&cache_seconds=604800" />
+  <img height="200" src="https://github-readme-stats-v1-thiagocajadev.vercel.app/api/top-langs?username=thiagocajadev&layout=compact&langs_count=8&card_width=370&hide_border=true&theme=github_dark_dimmed&cache_seconds=604800" alt="Thiago Cajá's most used languages on GitHub" />
 </span>
 <br><br>
 
