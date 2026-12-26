@@ -515,7 +515,7 @@ Agora com uma visão de processos, nada melhor do que definir a metodologia de t
 - **Explicando em detalhes cada fase e como aplicar**: [Detalhes do SDD](docs/md/pt-br/SDD-DETALHES.md)
 - **Um exemplo de Especificação**: [Exemplo de Especificação](docs/md/pt-br/SPEC-EXEMPLO.md)
 
-O Spec-Driven é um tipo de **Harness** (Aproveitamento de conhecimento), que utiliza os conceitos das especificações para aplicação em IA Nativa. O bom desenvolvedor acompanha a evolução de metodologias e complementos. Sempre penso em adicionar ao meu fluxo de trabalho melhorias, multiplicando com outros Devs.
+O Spec-Driven trabalha junto com o **Harness**, o programa que conecta o modelo de IA ao projeto, como Claude Code, Codex e Hermes. A especificação diz o que construir, e o harness executa. O bom desenvolvedor acompanha a evolução de metodologias e complementos. Sempre penso em adicionar ao meu fluxo de trabalho melhorias, multiplicando com outros Devs.
 
 ---
 
@@ -629,14 +629,11 @@ O Spec-Driven é um tipo de **Harness** (Aproveitamento de conhecimento), que ut
 <details>
 <summary><b>🤖 IA & Ferramentas</b></summary>
 
-### IA generativa
+### Agentes de IA (Harness)
 
 [![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://anthropic.com/claude)
 [![Codex](https://img.shields.io/badge/Codex-10a37f?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI+PHBhdGggZD0ibTEyIDIgMi40IDYuNkwyMSAxMWwtNi42IDIuNEwxMiAyMGwtMi40LTYuNkwzIDExbDYuNi0yLjR6Ii8+PC9zdmc+)](https://github.com/openai/codex)
-[![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)](https://gemini.google.com/)
-[![Kimi](https://img.shields.io/badge/Kimi-000000?style=for-the-badge&logo=kimi&logoColor=white)](https://www.kimi.com/)
-[![ChatGPT Plus](https://img.shields.io/badge/ChatGPT_Plus-10a37f?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI+PHBhdGggZD0ibTEyIDIgMi40IDYuNkwyMSAxMWwtNi42IDIuNEwxMiAyMGwtMi40LTYuNkwzIDExbDYuNi0yLjR6Ii8+PC9zdmc+)](https://openai.com/chatgpt)
-[![DeepSeek](https://img.shields.io/badge/DeepSeek-4D6BFE?style=for-the-badge&logo=deepseek&logoColor=white)](https://www.deepseek.com/)
+[![Hermes](https://img.shields.io/badge/Hermes-2F3640?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJtNCA2IDYgNi02IDZNMTMgMThoNyIvPjwvc3ZnPg==)](https://hermesagent.com)
 
 ### IDEs & editores
 
