@@ -22,6 +22,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 
 ### Fixed
 
+- Declared LF line endings in `.gitattributes`, the same recipe as the other repositories. The READMEs mixed CRLF and LF in a Windows checkout.
 - Reviewed both READMEs: Claude Code, Kimi and DeepSeek badges now carry their own icons, the Anthropic courses link points to `academy.claude.com`, the two stats images have alt text, and four slips in Portuguese and one phrase in English were corrected.
 - Added an Azure DevOps badge to `Planejamento & acompanhamento` / `Planning & tracking` in both READMEs, between Confluence and Google Keep. The `azuredevops` slug is gone from simple-icons, so the icon ships as an inline base64 SVG in the Azure blue `0078D4`, the same way the Azure and Visual Studio badges do.
 - Swapped the status badge in both READMEs from `Disponível para Projetos` / `Available for Projects` to `Trabalhando` / `Working`, and its color from green to blue. The developer is employed; the old label read as out of work. The badge still links to the contact email.
