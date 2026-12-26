@@ -681,7 +681,7 @@ O Spec-Driven trabalha junto com o **Harness**, o programa que conecta o modelo 
 
 ### Aprendizado Contínuo
 
-- [curso.dev](https://curso.dev) → Melhor curso de IA e WEB, sem enrolação e com didática incrível
+- [curso.dev](https://curso.dev) → IA e web na prática, com JavaScript, Next.js, Postgres e React
 - [balta.io](https://balta.io) → Universo .NET
 - [Anthropic](https://academy.claude.com/) → Cursos de IA
 
@@ -696,7 +696,7 @@ O Spec-Driven trabalha junto com o **Harness**, o programa que conecta o modelo 
 
 #### Pedagógico
 
-- [Filipe Deschamps](https://www.youtube.com/@FilipeDeschamps) → Ensina JS e web dev com narrativa cinematográfica e didática impecável
+- [Filipe Deschamps](https://www.youtube.com/@FilipeDeschamps) → Ensina Tecnologia de um jeito único
 - [Andre Balta](https://www.youtube.com/@baltaio) → Referência em .NET, C# e integração com LLMs
 - [CFTV](https://www.youtube.com/@codigofontetv) → Gabriel Fróes e Vanessa Weber cobrem notícias e conceitos de tecnologia de forma acessível
 - [Renato Augusto](https://www.youtube.com/@RenatoAugustoTech) → Referência em Arquitetura de Sistemas
